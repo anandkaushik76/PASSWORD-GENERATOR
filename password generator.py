@@ -12,4 +12,3 @@ password=upper+lower+num+sym
 generated_password="".join(random.sample(password, length))
 
 print(generated_password)
-4
